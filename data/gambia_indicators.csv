@@ -1,0 +1,31 @@
+year,indicator,value,description
+2008,democracy_satisfaction,65.2,Percentage satisfied with democracy
+2008,trust_government,58.4,Percentage trusting government
+2008,economic_conditions,45.3,Percentage rating economy as good
+2008,freedom_of_speech,72.1,Percentage feeling free to speak
+2008,corruption_perception,42.5,Percentage perceiving corruption as high
+2011,democracy_satisfaction,68.5,Percentage satisfied with democracy
+2011,trust_government,61.2,Percentage trusting government
+2011,economic_conditions,48.7,Percentage rating economy as good
+2011,freedom_of_speech,74.3,Percentage feeling free to speak
+2011,corruption_perception,45.8,Percentage perceiving corruption as high
+2014,democracy_satisfaction,71.3,Percentage satisfied with democracy
+2014,trust_government,64.5,Percentage trusting government
+2014,economic_conditions,52.1,Percentage rating economy as good
+2014,freedom_of_speech,76.8,Percentage feeling free to speak
+2014,corruption_perception,48.2,Percentage perceiving corruption as high
+2017,democracy_satisfaction,58.9,Percentage satisfied with democracy
+2017,trust_government,52.3,Percentage trusting government
+2017,economic_conditions,38.4,Percentage rating economy as good
+2017,freedom_of_speech,65.7,Percentage feeling free to speak
+2017,corruption_perception,55.6,Percentage perceiving corruption as high
+2020,democracy_satisfaction,73.6,Percentage satisfied with democracy
+2020,trust_government,69.8,Percentage trusting government
+2020,economic_conditions,55.9,Percentage rating economy as good
+2020,freedom_of_speech,81.2,Percentage feeling free to speak
+2020,corruption_perception,41.3,Percentage perceiving corruption as high
+2023,democracy_satisfaction,76.4,Percentage satisfied with democracy
+2023,trust_government,72.1,Percentage trusting government
+2023,economic_conditions,58.6,Percentage rating economy as good
+2023,freedom_of_speech,83.5,Percentage feeling free to speak
+2023,corruption_perception,38.9,Percentage perceiving corruption as high
